@@ -1,11 +1,18 @@
 # SabresAi Codex Plugin
 
+![SabresAi logo](./plugins/marketing-engine/assets/logo.png)
+
 Downloadable Codex plugin bundle for SabresAi services.
 
 This repository packages two installable skills:
 
 - `marketing-engine`
 - `sabres-ai-post-agent`
+
+## Download
+
+- Latest release: [v0.1.1](https://github.com/mrgever/sabresai-codex-plugin/releases/tag/v0.1.1)
+- Direct ZIP: [marketing-engine-plugin-0.1.1.zip](https://github.com/mrgever/sabresai-codex-plugin/releases/download/v0.1.1/marketing-engine-plugin-0.1.1.zip)
 
 ## What It Does
 
@@ -33,6 +40,8 @@ Uses the SabresAi app API to:
 plugins/
   marketing-engine/
     .codex-plugin/plugin.json
+    README.md
+    assets/
     skills/
       marketing-engine/
       sabres-ai-post-agent/
@@ -40,40 +49,38 @@ plugins/
       package_plugin.py
 ```
 
-## Build Downloadable ZIP
-
-```bash
-python3 plugins/marketing-engine/scripts/package_plugin.py --output-dir ./dist --version 0.1.0
-```
-
-The archive will be written to:
-
-```text
-./dist/marketing-engine-plugin-0.1.0.zip
-```
-
 ## Install From Source
-
-Clone the repository and use the plugin folder:
 
 ```bash
 git clone https://github.com/mrgever/sabresai-codex-plugin.git
 cd sabresai-codex-plugin
 ```
 
-The plugin root is:
+Plugin root:
 
 ```text
 ./plugins/marketing-engine
 ```
 
-## Skill Prerequisites
+## Build Downloadable ZIP
+
+```bash
+python3 plugins/marketing-engine/scripts/package_plugin.py --output-dir ./dist/plugins --version 0.1.1
+```
+
+Archive output:
+
+```text
+./dist/plugins/marketing-engine-plugin-0.1.1.zip
+```
+
+## Prerequisites
 
 ### `marketing-engine`
 
 You need a working `marketing-engine` CLI.
 
-The bundled wrapper resolves it in this order:
+Resolution order:
 
 1. `MARKETING_ENGINE_BIN`
 2. `MARKETING_ENGINE_HOME`
@@ -84,15 +91,20 @@ The bundled wrapper resolves it in this order:
 
 You need a running SabresAi app stack.
 
-The bundled wrapper resolves the app base URL in this order:
+Resolution order:
 
 1. `SABRES_APP_URL`
 2. `--base-url`
 3. default `http://localhost:3000`
 
-## Release Artifact
+## Included Files
 
-GitHub releases should attach the generated ZIP file so users can download the plugin directly.
+- Plugin manifest
+- Marketplace entry
+- Two installable skills
+- Bootstrap helper for `marketing-engine`
+- Packaging script
+- Branded assets
 
 ## License
 

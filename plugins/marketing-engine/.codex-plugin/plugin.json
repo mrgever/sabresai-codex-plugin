@@ -1,6 +1,6 @@
 {
   "name": "marketing-engine",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Exposes SabresAi marketing services as installable Codex skills, including marketing-engine and AI post-agent flows.",
   "author": {
     "name": "SabresAi",
@@ -31,6 +31,8 @@
     "websiteURL": "https://app.clawd.marketing",
     "privacyPolicyURL": "https://app.clawd.marketing/privacy",
     "termsOfServiceURL": "https://app.clawd.marketing/terms",
+    "logoPath": "./assets/logo.png",
+    "iconPath": "./assets/logo-512.png",
     "defaultPrompt": [
       "Use $marketing-engine to generate Instagram posts from this image.",
       "Use $sabres-ai-post-agent to generate and publish AI post drafts.",

@@ -30,7 +30,7 @@ def build_zip(output_dir: Path, version: str) -> Path:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Package the marketing-engine plugin as a downloadable ZIP")
     parser.add_argument("--output-dir", default=str(DEFAULT_OUTPUT_DIR), help="Directory to place the archive")
-    parser.add_argument("--version", default="0.1.0", help="Archive version suffix")
+    parser.add_argument("--version", default="0.1.1", help="Archive version suffix")
     args = parser.parse_args()
 
     try:
