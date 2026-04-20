@@ -1,0 +1,7 @@
+interface:
+  display_name: "Marketing Engine"
+  short_description: "Turn media into marketing posts"
+  default_prompt: "Use $marketing-engine to analyze media and generate platform-ready marketing posts."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,41 @@
+{
+  "name": "marketing-engine",
+  "version": "0.1.0",
+  "description": "Exposes SabresAi marketing services as installable Codex skills, including marketing-engine and AI post-agent flows.",
+  "author": {
+    "name": "SabresAi",
+    "email": "support@clawd.marketing",
+    "url": "https://app.clawd.marketing"
+  },
+  "homepage": "https://github.com/mrgever/sabresai-codex-plugin",
+  "repository": "https://github.com/mrgever/sabresai-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "content",
+    "social-media",
+    "media-analysis",
+    "sabresai"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Marketing Engine",
+    "shortDescription": "Use SabresAi services as Codex skills",
+    "longDescription": "Bundles SabresAi marketing-engine and AI post-agent capabilities into installable Codex skills for media analysis, post generation, review, and scheduling.",
+    "developerName": "SabresAi",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://app.clawd.marketing",
+    "privacyPolicyURL": "https://app.clawd.marketing/privacy",
+    "termsOfServiceURL": "https://app.clawd.marketing/terms",
+    "defaultPrompt": [
+      "Use $marketing-engine to generate Instagram posts from this image.",
+      "Use $sabres-ai-post-agent to generate and publish AI post drafts.",
+      "Use $marketing-engine to analyze this video and suggest marketing angles."
+    ],
+    "brandColor": "#6D5DF6"
+  }
+}

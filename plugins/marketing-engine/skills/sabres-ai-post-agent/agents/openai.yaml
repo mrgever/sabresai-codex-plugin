@@ -1,0 +1,7 @@
+interface:
+  display_name: "Sabres AI Post Agent"
+  short_description: "Generate and publish AI post drafts"
+  default_prompt: "Use $sabres-ai-post-agent to generate, review, and publish SabresAi AI post drafts."
+
+policy:
+  allow_implicit_invocation: true

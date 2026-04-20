@@ -1,0 +1,20 @@
+{
+  "name": "sabresai-plugins",
+  "interface": {
+    "displayName": "SabresAi Plugins"
+  },
+  "plugins": [
+    {
+      "name": "marketing-engine",
+      "source": {
+        "source": "local",
+        "path": "./plugins/marketing-engine"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
